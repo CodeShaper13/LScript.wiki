@@ -1,3 +1,8 @@
+All characters are represented by a Token.  This table provides translations from characters to Tokens.
+
+
+### Mappings
+***
 0  =  `RED RED`
 
 1  =  `GREEN RED`
@@ -185,4 +190,3 @@ $  =  `BROWN LIGHT_GRAY`
 \t =  `TAN BLUE`
 
 \n =  `TAN WHITE`
-
